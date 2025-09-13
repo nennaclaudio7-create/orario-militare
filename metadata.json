@@ -1,0 +1,5 @@
+{
+  "name": "Orario di Lavoro Militare",
+  "description": "Un'applicazione per la gestione e il calcolo delle ore di lavoro, straordinari, licenze e permessi per il personale militare, con generazione di report mensili tramite intelligenza artificiale.",
+  "requestFramePermissions": []
+}

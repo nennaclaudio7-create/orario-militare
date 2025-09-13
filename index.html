@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orario di Lavoro Militare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        oswald: ['Oswald', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': 'var(--primary)',
+                        'secondary': 'var(--secondary)',
+                        'accent': 'var(--accent)',
+                        'background': 'var(--background)',
+                        'surface': 'var(--surface)',
+                        'border-color': 'var(--border)',
+                        'success': 'var(--success)',
+                        'warning': 'var(--warning)',
+                        'danger': 'var(--danger)',
+                        'info': 'var(--info)',
+                        'special': 'var(--special)',
+                    },
+                    keyframes: {
+                        'fade-in': {
+                          '0%': { opacity: '0', transform: 'scale(0.95)' },
+                          '100%': { opacity: '1', transform: 'scale(1)' },
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fade-in 0.2s ease-out forwards',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        :root {
+            --background: #f4f7f6;
+            --surface: #ffffff;
+            --primary: #2c3e50;
+            --secondary: #7f8c8d;
+            --accent: #2980b9;
+            --border: #e0e0e0;
+            --success: #27ae60;
+            --warning: #f39c12;
+            --danger: #c0392b;
+            --info: #3498db;
+            --special: #8e44ad;
+        }
+
+        body.dark {
+            --background: #111827; /* Deep Navy Blue */
+            --surface: #1f2937;    /* Darker Gray */
+            --primary: #f9fafb;     /* Off-white */
+            --secondary: #9ca3af;   /* Lighter Gray */
+            --accent: #3b82f6;      /* Brighter Blue */
+            --border: #374151;      /* Mid Gray */
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.19.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-background text-primary font-sans antialiased">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
